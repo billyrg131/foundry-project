@@ -1,0 +1,2 @@
+Here are addresses of SimpleStorage contracts deployed on zkSync Sepolia testnet:
+0xa616F75Aedab5fd2be47cBc799f6cac19279e7B2
